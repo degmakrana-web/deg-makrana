@@ -1,0 +1,11 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /api
+Disallow: /_next
+
+# Host
+Host: https://dildhanieducationgroupmakrana.com
+
+# Sitemaps
+Sitemap: https://dildhanieducationgroupmakrana.com/sitemap.xml
